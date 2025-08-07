@@ -15,7 +15,7 @@ This project demonstrates a real-time data ingestion pipeline that streams Reddi
 
 ## 📊 Architecture
 
-
+reddit-ingestion-aws/architecture/architecture.png
 
 ---
 
